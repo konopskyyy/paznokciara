@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "project": "Paznokciara",
+  "language": {
+    "communication": "pl",
+    "tasks": "pl",
+    "code": "en"
+  },
+  "sections": {
+    "roadmap": "Roadmap",
+    "backlog": "Backlog",
+    "ready": "Ready",
+    "inProgress": "In Progress",
+    "review": "Review",
+    "blocked": "Blocked"
+  },
+  "defaultSection": "backlog",
+  "agents": {
+    "opencode": "agent:opencode",
+    "claude": "agent:claude",
+    "human": "agent:human"
+  },
+  "labels": {
+    "areas": [
+      "area:backend",
+      "area:frontend",
+      "area:infra",
+      "area:docs",
+      "area:design",
+      "area:qa"
+    ],
+    "types": [
+      "type:epic",
+      "type:feature",
+      "type:bug",
+      "type:spike",
+      "type:chore"
+    ],
+    "epicPrefix": "epic:"
+  },
+  "priorities": {
+    "p1": "Blokuje bieżący milestone lub inne zadanie",
+    "p2": "Bieżący milestone",
+    "p3": "Następny milestone",
+    "p4": "Pomysł"
+  },
+  "workflow": {
+    "branchPrefix": "task/",
+    "maxTaskMinutes": 120,
+    "maxDiffLines": 400,
+    "maxFiles": 5,
+    "claimCommentPrefix": "claimed by"
+  }
+}
